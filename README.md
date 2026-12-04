@@ -61,7 +61,7 @@ cd Password-Generator
 ### 3. Run the Program
 
 ```bash
-python main.py
+Password_Generator.py
 ```
 
 **Requirements:** Python 3.x. No external libraries are required.
